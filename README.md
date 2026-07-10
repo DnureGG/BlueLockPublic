@@ -1,0 +1,2 @@
+# BlueLockPublic
+Manga
